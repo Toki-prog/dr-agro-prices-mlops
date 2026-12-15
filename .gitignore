@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+data/raw/*.csv
+data/raw/*.xlsx
+data/processed/agro_features.parquet
+mlflow.db
+mlruns/
+.DS_Store
