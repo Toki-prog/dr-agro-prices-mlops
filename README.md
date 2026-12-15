@@ -262,7 +262,7 @@ Wholesale and retail price reports published by Dominican Republic government ag
 
 ## License
 
-Add a license of your choice (for example, MIT) as a `LICENSE` file in the repository root.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
